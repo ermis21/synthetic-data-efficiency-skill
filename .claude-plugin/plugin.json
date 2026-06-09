@@ -1,0 +1,10 @@
+{
+  "name": "synthetic-data-efficiency",
+  "version": "1.0.0",
+  "description": "Trigger when generating synthetic datasets with an LLM (queries, Q&A pairs, labels, augmentations, distillation data) at scale and the user wants to cut cost or raise throughput.",
+  "author": { "name": "Ermis Katsaounis", "url": "https://github.com/ermis21" },
+  "homepage": "https://github.com/ermis21/synthetic-data-efficiency-skill",
+  "repository": "https://github.com/ermis21/synthetic-data-efficiency-skill",
+  "license": "MIT",
+  "keywords": ["synthetic-data","llm","dataset","generation","efficiency","throughput","cost","batch-api","prompt-caching","rate-limit"]
+}
